@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Matemática no Meu Ritmo</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>🌈 Matemática no Meu Ritmo</h1>
+        <p>Aprender pode ser divertido! Cada um tem seu ritmo.</p>
+    </header>
+
+    <main>
+
+        <!-- TELA INICIAL -->
+        <section id="telaInicial">
+
+            <div class="cartao">
+                <h2>Olá! Que bom ter você aqui! 💜</h2>
+                <p>Vamos aprender matemática brincando?</p>
+            </div>
+
+            <!-- ESCOLHA DA VOZ -->
+            <div class="cartao">
+                <h2>🎧 Escolha uma voz</h2>
+
+                <p>Escolha uma das vozes disponíveis no seu computador.</p>
+
+                <label for="seletorVoz">Voz disponível:</label>
+
+                <select id="seletorVoz">
+                    <option value="">Voz padrão do computador</option>
+                </select>
+
+                <button type="button" id="botaoTestarVoz">
+                    🔊 Testar voz
+                </button>
+
+                <p id="avisoVoz" aria-live="polite">
+                    Carregando vozes...
+                </p>
+            </div>
+
+            <!-- MENU DE OPERAÇÕES -->
+            <div class="cartao">
+                <h2>📚 Escolha uma atividade</h2>
+
+                <div class="botoes-operacoes">
+
+                    <button class="operacao adicao" data-operacao="adicao">
+                        ➕ ADIÇÃO
+                    </button>
+
+                    <button class="operacao subtracao" data-operacao="subtracao">
+                        ➖ SUBTRAÇÃO
+                    </button>
+
+                    <button class="operacao multiplicacao" data-operacao="multiplicacao">
+                        ✖️ MULTIPLICAÇÃO
+                    </button>
+
+                    <button class="operacao divisao" data-operacao="divisao">
+                        ➗ DIVISÃO
+                    </button>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- TELA DOS EXERCÍCIOS -->
+        <section id="telaAtividade" hidden>
+
+            <div class="cartao atividade">
+
+                <h2 id="tituloOperacao">Atividade</h2>
+
+                <p id="numeroExercicio">Exercício 1 de 6</p>
+
+                <progress id="progresso" value="1" max="6"></progress>
+
+                <div class="pergunta">
+                    <p id="perguntaMatematica">Quanto é 2 + 3?</p>
+                </div>
+
+                <label for="resposta" id="rotuloResposta">
+                    Digite sua resposta:
+                </label>
+
+                <input
+                    type="number"
+                    id="resposta"
+                    placeholder="Sua resposta"
+                    autocomplete="off"
+                >
+
+                <button type="button" id="botaoConferir">
+                    Conferir resposta
+                </button>
+
+                <p id="mensagemResultado" aria-live="polite"></p>
+
+                <button type="button" id="botaoProximo" hidden>
+                    Próximo exercício ➡️
+                </button>
+
+                <button type="button" id="botaoVoltar" class="voltar">
+                    Voltar às atividades
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>💙 Matemática no Meu Ritmo — Aprendendo com carinho e diversão.</p>
+    </footer>
+
+</body>
+</html>
